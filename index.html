@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvin González Rojas · Desarrollador Frontend</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-text">
+            <span>M</span><span>A</span><span>R</span><span>V</span><span>I</span><span>N</span>
+        </div>
+        <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Animated Background -->
+    <div class="bg-grid"></div>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <canvas id="particles"></canvas>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-logo">MGR<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero" class="nav-link active">Inicio</a></li>
+            <li><a href="#about" class="nav-link">Sobre Mí</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#experience" class="nav-link">Experiencia</a></li>
+            <li><a href="#education" class="nav-link">Educación</a></li>
+            <li><a href="#contact" class="nav-link">Contacto</a></li>
+        </ul>
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            <span class="status-text">Disponible</span>
+        </div>
+        <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" aria-hidden="true">
+        <ul>
+            <li><a href="#hero" class="mobile-link">Inicio</a></li>
+            <li><a href="#about" class="mobile-link">Sobre Mí</a></li>
+            <li><a href="#skills" class="mobile-link">Skills</a></li>
+            <li><a href="#experience" class="mobile-link">Experiencia</a></li>
+            <li><a href="#education" class="mobile-link">Educación</a></li>
+            <li><a href="#contact" class="mobile-link">Contacto</a></li>
+        </ul>
+        <div class="mobile-status">
+            <span class="status-dot"></span>
+            <span>Disponible para proyectos</span>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+        <div class="hero-marquee">
+            <div class="marquee-track">
+                <span>FRONTEND DEVELOPER · </span>
+                <span>UI DESIGNER · </span>
+                <span>FULL STACK · </span>
+                <span>FREELANCER · </span>
+                <span>CREATIVE CODER · </span>
+                <span>FRONTEND DEVELOPER · </span>
+                <span>UI DESIGNER · </span>
+                <span>FULL STACK · </span>
+                <span>FREELANCER · </span>
+                <span>CREATIVE CODER · </span>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge glass">
+                <span class="badge-pulse"></span>
+                <span>Estudiante · UNA Costa Rica · 3er año</span>
+            </div>
+
+            <h1 class="hero-title">
+                <span class="title-line" data-text="MARVIN">MARVIN</span>
+                <span class="title-line outlined" data-text="GONZÁLEZ">GONZÁLEZ</span>
+                <span class="title-line" data-text="ROJAS">ROJAS</span>
+            </h1>
+
+            <p class="hero-subtitle reveal">
+                <span class="cursor-typing" id="typing"></span>
+            </p>
+
+            <div class="hero-cta reveal">
+                <a href="#contact" class="btn btn-primary magnetic">
+                    <span>Trabajemos juntos</span>
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-7-7l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="#about" class="btn btn-ghost magnetic">
+                    <span>Conoce más</span>
+                </a>
+            </div>
+
+            <div class="hero-stats reveal">
+                <div class="stat">
+                    <div class="stat-num" data-count="3">0</div>
+                    <div class="stat-label">Años<br>programando</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num" data-count="20">0</div>
+                    <div class="stat-label">Proyectos<br>completados</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num" data-count="8">0</div>
+                    <div class="stat-label">Tecnologías<br>dominadas</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+        <div class="section-header">
+            <span class="section-tag">01 · Sobre mí</span>
+            <h2 class="section-title split-text">Pasión por crear<br>experiencias <em>únicas</em></h2>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-card glass tilt">
+                <div class="card-glow"></div>
+                <p class="about-text">
+                    Soy Marvin, tengo <strong>20 años</strong> y vivo cada línea de código como una oportunidad para construir algo memorable. Estudio Ingeniería en la <strong>Universidad Nacional de Costa Rica</strong>, y combino la academia con proyectos reales como freelancer.
+                </p>
+                <p class="about-text">
+                    Lo que más me apasiona es el <em>frontend</em> y el <em>UI Design</em>: animaciones, microinteracciones, transiciones y todo lo que hace que una interfaz se sienta viva. Diseño y desarrollo interfaces con un nivel avanzado, cuidando cada detalle visual, de jerarquía y experiencia. También me muevo cómodo en el backend y bases de datos, lo que me permite entregar productos completos de punta a punta.
+                </p>
+            </div>
+
+            <div class="about-cards">
+                <div class="mini-card glass">
+                    <div class="mini-icon">⚡</div>
+                    <h3>Frontend Avanzado</h3>
+                    <p>Angular, React, Vue.js, TypeScript</p>
+                </div>
+                <div class="mini-card glass">
+                    <div class="mini-icon">🎨</div>
+                    <h3>UI Designer Avanzado</h3>
+                    <p>Diseño visual, motion, microinteracciones</p>
+                </div>
+                <div class="mini-card glass">
+                    <div class="mini-icon">⚙</div>
+                    <h3>Backend · DB</h3>
+                    <p>.NET, Python, SQL</p>
+                </div>
+                <div class="mini-card glass">
+                    <div class="mini-icon">🚀</div>
+                    <h3>Freelance Ready</h3>
+                    <p>Comunicación · entregas rápidas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+        <div class="section-header">
+            <span class="section-tag">02 · Stack técnico</span>
+            <h2 class="section-title split-text">Tecnologías que <em>domino</em></h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card glass tilt" data-color="#dd0031">
+                <div class="skill-header">
+                    <div class="skill-name">Angular</div>
+                    <div class="skill-level">95%</div>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-fill="95"></div></div>
+                <div class="skill-tag">Framework</div>
+            </div>
+
+            <div class="skill-card glass tilt" data-color="#61dafb">
+                <div class="skill-header">
+                    <div class="skill-name">React</div>
+                    <div class="skill-level">92%</div>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-fill="92"></div></div>
+                <div class="skill-tag">Library</div>
+            </div>
+
+            <div class="skill-card glass tilt" data-color="#42b883">
+                <div class="skill-header">
+                    <div class="skill-name">Vue.js</div>
+                    <div class="skill-level">88%</div>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-fill="88"></div></div>
+                <div class="skill-tag">Framework</div>
+            </div>
+
+            <div class="skill-card glass tilt" data-color="#3178c6">
+                <div class="skill-header">
+                    <div class="skill-name">TypeScript</div>
+                    <div class="skill-level">93%</div>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-fill="93"></div></div>
+                <div class="skill-tag">Lenguaje</div>
+            </div>
+
+            <div class="skill-card glass tilt" data-color="#512bd4">
+                <div class="skill-header">
+                    <div class="skill-name">.NET</div>
+                    <div class="skill-level">85%</div>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-fill="85"></div></div>
+                <div class="skill-tag">Backend</div>
+            </div>
+
+            <div class="skill-card glass tilt" data-color="#3776ab">
+                <div class="skill-header">
+                    <div class="skill-name">Python</div>
+                    <div class="skill-level">87%</div>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-fill="87"></div></div>
+                <div class="skill-tag">Lenguaje</div>
+            </div>
+
+            <div class="skill-card glass tilt" data-color="#000080">
+                <div class="skill-header">
+                    <div class="skill-name">Lua</div>
+                    <div class="skill-level">82%</div>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-fill="82"></div></div>
+                <div class="skill-tag">Lenguaje</div>
+            </div>
+
+            <div class="skill-card glass tilt" data-color="#f29111">
+                <div class="skill-header">
+                    <div class="skill-name">SQL</div>
+                    <div class="skill-level">88%</div>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-fill="88"></div></div>
+                <div class="skill-tag">Base de datos</div>
+            </div>
+
+            <div class="skill-card glass tilt" data-color="#f0abfc">
+                <div class="skill-header">
+                    <div class="skill-name">UI Design</div>
+                    <div class="skill-level">94%</div>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-fill="94"></div></div>
+                <div class="skill-tag">Diseño · UX</div>
+            </div>
+        </div>
+
+        <div class="skills-marquee">
+            <div class="marquee-track reverse">
+                <span>HTML5 ✦</span><span>CSS3 ✦</span><span>JavaScript ✦</span><span>Git ✦</span>
+                <span>Node.js ✦</span><span>REST APIs ✦</span><span>Responsive Design ✦</span><span>UI/UX ✦</span>
+                <span>HTML5 ✦</span><span>CSS3 ✦</span><span>JavaScript ✦</span><span>Git ✦</span>
+                <span>Node.js ✦</span><span>REST APIs ✦</span><span>Responsive Design ✦</span><span>UI/UX ✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section experience">
+        <div class="section-header">
+            <span class="section-tag">03 · Experiencia</span>
+            <h2 class="section-title split-text">Trayectoria <em>profesional</em></h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass tilt">
+                    <div class="timeline-header">
+                        <span class="timeline-date">2023 — Presente</span>
+                        <span class="timeline-tag active">Activo</span>
+                    </div>
+                    <h3>Frontend Developer · UI Designer Freelancer</h3>
+                    <p class="timeline-company">Proyectos independientes · Clientes internacionales</p>
+                    <p class="timeline-desc">
+                        Diseño y desarrollo de interfaces modernas, responsivas e interactivas. Trabajo combinado de UI Design y código: desde el wireframe hasta el deploy. Implementación de animaciones avanzadas, optimización de rendimiento y entrega continua de soluciones a la medida.
+                    </p>
+                    <div class="timeline-tech">
+                        <span>UI Design</span><span>Angular</span><span>React</span><span>Vue</span><span>TypeScript</span><span>SQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass tilt">
+                    <div class="timeline-header">
+                        <span class="timeline-date">2022 — 2023</span>
+                    </div>
+                    <h3>Proyectos con clientes reales</h3>
+                    <p class="timeline-company">Práctica profesional independiente</p>
+                    <p class="timeline-desc">
+                        Construcción de landing pages, dashboards y aplicaciones web a la medida. Coordinación directa con clientes, levantamiento de requerimientos y despliegue en producción.
+                    </p>
+                    <div class="timeline-tech">
+                        <span>React</span><span>Node</span><span>SQL</span><span>UI/UX</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass tilt">
+                    <div class="timeline-header">
+                        <span class="timeline-date">2021 — 2022</span>
+                    </div>
+                    <h3>Primeros pasos como desarrollador</h3>
+                    <p class="timeline-company">Aprendizaje autodidacta · Proyectos personales</p>
+                    <p class="timeline-desc">
+                        Exploración de múltiples lenguajes y frameworks. Construcción de un portafolio inicial mientras combinaba estudios universitarios con desarrollo de proyectos reales.
+                    </p>
+                    <div class="timeline-tech">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section education">
+        <div class="section-header">
+            <span class="section-tag">04 · Educación</span>
+            <h2 class="section-title split-text">Formación <em>académica</em></h2>
+        </div>
+
+        <div class="education-card glass tilt">
+            <div class="edu-bg-glow"></div>
+            <div class="edu-content">
+                <div class="edu-badge">UNA</div>
+                <div class="edu-info">
+                    <h3>Universidad Nacional de Costa Rica</h3>
+                    <p class="edu-degree">Estudiante de Ingeniería · 3er año</p>
+                    <p class="edu-desc">
+                        Formación integral en ciencias de la computación, ingeniería de software, bases de datos y desarrollo de sistemas. Aprendizaje constante combinado con proyectos profesionales reales.
+                    </p>
+                    <div class="edu-progress">
+                        <div class="edu-progress-label">
+                            <span>Avance académico</span>
+                            <span>~60%</span>
+                        </div>
+                        <div class="edu-bar"><div class="edu-fill"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+        <div class="section-header center">
+            <span class="section-tag">05 · Contacto</span>
+            <h2 class="section-title big split-text">¿Listo para <em>crear</em> algo<br>increíble juntos?</h2>
+        </div>
+
+        <div class="contact-content">
+            <a href="mailto:marvin.gl@gmail.com" class="contact-mail magnetic">
+                <span class="mail-text">marvin.gl@gmail.com</span>
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-7-7l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+
+            <div class="contact-info">
+                <div class="info-item">
+                    <span class="info-label">Ubicación</span>
+                    <span class="info-value">Costa Rica 🇨🇷</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Estado</span>
+                    <span class="info-value"><span class="status-dot inline"></span> Abierto a proyectos</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Modalidad</span>
+                    <span class="info-value">Remoto · Freelance</span>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-text">© 2026 · Marvin González Rojas · Diseñado y codeado con ❤</div>
+            <div class="footer-version">v1.0 · Hecho en Costa Rica</div>
+        </footer>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
